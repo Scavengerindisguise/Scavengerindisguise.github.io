@@ -1,0 +1,99 @@
+{
+  "name": "Shourya Dey",
+  "headerTagline": "Hello I'm Shourya Dey -- A software engineer | Product Engineer | Founder -- with an eye for good designs and architecting software systems for brands and individuals. I'm based out of Bengaluru and occasionally work as a digital nomad from different locations.",
+  "darkMode": true,
+  "showResume": true,
+  "socials": [
+    {
+      "id": "1",
+      "title": "Github",
+      "link": "https://github.com/Scavengerindisguise"
+    },
+    {
+      "id": "2",
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/in/shouryadey"
+    },
+    {
+      "id": "5",
+      "title": "Email",
+      "link": "mailto:sam.3337@gmail.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "Digital Nomads Platform",
+      "description": "A project I am working on using my frontend knowledge(NextJs, Tailwind, Frontend Architecture) and user experience design which I have gained over the last few years and also building a backend using NodeJs, ExpressJs, Prisma, PostgresSql which I learned over the last few months",
+      "imageSrc": "/images/dnz.png",
+      "url": "https://digitalnomadz.world/landing"
+    },
+    {
+      "id": "2",
+      "title": "Seven Sisters Trails",
+      "description": "A project I have started recently to explore the capabilities of AI and to tinker around. Its a playground as of now. ",
+      "imageSrc": "/images/sst.png",
+      "url": "https://seven-st-delta.vercel.app/"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Web Application Development",
+      "description": "Understanding requirements in layman language and translating that to tech requirements and creating a roadmap based on that until final product is delivered. "
+    },
+    {
+      "id": "2",
+      "title": "AI Integration",
+      "description": "Experienced in integrating AI services into your application using full  extent of its capabilities."
+    },
+    {
+      "id": "3",
+      "title": "Web Design",
+      "description": "Creating rough mockups on tools like canva and then translating it to frontend design of a website or web application"
+    }
+  ],
+  "aboutpara": "With over 9 years of experience designing and developing frontends for a wide range of applications and products, I have gained deep expertise in building scalable, user-focused systems. Throughout my career, I have worked with JavaScript and modern frameworks such as React, Next.js, and Angular, helping teams deliver robust and engaging digital experiences.\n\nOver the past few months, I have intentionally expanded my focus beyond the frontend to understand the complete software development lifecycle. This led me to dive into backend systems, architecture, and infrastructure while building and validating my own ideas and products.\n\nMy interest in computers started early. Growing up, I spent countless hours gaming, experimenting with different operating systems, troubleshooting hardware and driver issues, and exploring both Windows and Linux environments. That curiosity eventually evolved into a career in software engineering.\n\nToday, I am looking for opportunities where I can contribute as a full-stack engineer while also taking on broader challenges that extend beyond pure technology. I enjoy solving business problems, turning ideas into products, and collaborating with people from different backgrounds.\n\nOutside of work, you'll find me traveling, reading both fiction and non-fiction, staying active through fitness, following sports, and recently sharing my thoughts through writing and blogging.\n\nIf you're building something interesting and believe I can help bring your ideas to life, let's connect.",
+  "resume": {
+    "tagline": "👋  I'm a software engineer, product designer.",
+    "description": "I have delivered world-class user experiences to millions of people. Well-versed with React, Javascript, and most of the Web frameworks.",
+    "experiences": [
+      {
+        "id": "1",
+        "dates": "March 2022 - Present",
+        "type": "Full Time",
+        "position": "Frontend Engineer at X",
+        "bullets": "Bullet One, Bullet Two"
+      },
+      {
+        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
+        "dates": "July 2020 - March 2022",
+        "type": "Full Time",
+        "position": "Frontend Engineer at X",
+        "bullets": "Worked on the frontend of a React application, Worked on the frontend of a React application"
+      }
+    ],
+    "education": {
+      "universityName": "University X",
+      "universityDate": "2016-2020",
+      "universityPara": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry&apos;s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book"
+    },
+    "languages": [
+      "Javascript",
+      "HTML5",
+      "CSS",
+      "Python",
+      "Go"
+    ],
+    "frameworks": [
+      "React",
+      "Typescript",
+      "NodeJs"
+    ],
+    "others": [
+      "Figma",
+      "AdobeXD",
+      "AWS"
+    ]
+  }
+}
